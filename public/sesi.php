@@ -17,7 +17,10 @@ function mulaiSesi(): void
         'httponly' => true,
         'samesite' => 'Strict',
     ]);
-    session_start();
+    if (!session_start()) {
+        http_response_code(500);
+        exit('Sesi tidak dapat dibuka. Periksa session.save_path.');
+    }
     header('Cache-Control: no-store');
 }
 

@@ -24,7 +24,10 @@ if ($nama !== $akunDemo || !$sandiBenar) {
 }
 
 mulaiSesi();
-session_regenerate_id(true);
+if (!session_regenerate_id(true)) {
+    http_response_code(500);
+    exit('Sesi baru tidak dapat dibuat.');
+}
 $_SESSION = [
     'nama' => $akunDemo,
     'kedaluwarsa' => time() + 1800,
