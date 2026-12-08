@@ -1,0 +1,11 @@
+Pengujian HTTP aktual dengan server pengembangan PHP 8.4.28 (Linux)
+Jalur aplikasi: /portal-login/
+
+LULUS | U01 Beranda, formulir, dan jalur dashboard.html tersedia.
+LULUS | U02 Formulir kosong ditolak.
+LULUS | U03 Kata sandi salah ditolak.
+LULUS | U04 Dashboard tanpa sesi mengarah ke login.
+LULUS | U05 Akun demo membuat sesi dan membuka dashboard.
+LULUS | U06 Token logout keliru ditolak dan sesi masih aktif.
+LULUS | U07 Logout berhasil dan cookie sesi lama tidak membuka dashboard.
+LULUS | U08 Login langsung melalui GET ditolak.
