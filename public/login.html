@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | Portal Praktikum</title>
+  <script src="static/login.js" defer></script>
+  <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+  <header>RPL Terapan · Pertemuan 12</header>
+  <main class="panel">
+    <h1>Masuk ke portal</h1>
+    <p class="hint">Akun demo: <strong>mahasiswa</strong> / <strong>RPL12Demo!</strong></p>
+    <p id="pesan" class="error" role="alert" hidden></p>
+    <form method="post" action="proses_login.php">
+      <label for="username">Nama pengguna</label>
+      <input id="username" name="username" autocomplete="username" required maxlength="64">
+      <label for="password">Kata sandi</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required maxlength="128">
+      <button type="submit">Masuk</button>
+    </form>
+    <p><a href="index.html">Kembali ke beranda</a></p>
+  </main>
+</body>
+</html>
